@@ -6,7 +6,7 @@ This project was created as part of my journey learning Python and exploring the
 
 ---
 
-## 🚀 Features
+## •Features
 
 - Calculate your Earth-equivalent weight on 7 different planets.
 - Select a planet from a list.
